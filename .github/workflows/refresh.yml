@@ -2,7 +2,7 @@ name: Refresh VPNGate pools
 
 on:
   schedule:
-    - cron: "23 4 */3 * *"   # every 3 days, 04:23 UTC (12:23 Beijing)
+    - cron: "23 */6 * * *"   # every 3 days, 04:23 UTC (12:23 Beijing)
   workflow_dispatch: {}       # manual "Run workflow" button
 
 permissions:
