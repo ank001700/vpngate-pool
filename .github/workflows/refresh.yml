@@ -1,0 +1,68 @@
+name: Refresh VPNGate pools
+
+on:
+  schedule:
+    - cron: "23 4 */3 * *"   # every 3 days, 04:23 UTC (12:23 Beijing)
+  workflow_dispatch: {}       # manual "Run workflow" button
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout this repo
+        uses: actions/checkout@v4
+
+      - name: Checkout upstream generator
+        uses: actions/checkout@v4
+        with:
+          repository: erick-hj010/vpngate-auto-sub
+          path: upstream
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install PyYAML
+        run: pip install pyyaml
+
+      - name: Build JP pool (official API, mirror fallback)
+        run: |
+          build() {
+            python3 upstream/scripts/build_clash.py --country "$1" --tcp-only --top-n "$2" \
+              --out "pool-$3-raw.yaml" > "pool-$3-summary.json" 2> "pool-$3.log"
+          }
+          build JP 20 jp || {
+            curl -fsSL "https://cdn.jsdelivr.net/gh/GeorgeXie2333/vpngate-list-mirror@latest/data/vpngate.csv" -o vpngate.csv
+            python3 upstream/scripts/build_clash.py --country JP --tcp-only --top-n 20 \
+              --csv vpngate.csv --out pool-jp-raw.yaml > pool-jp-summary.json 2> pool-jp.log
+          }
+          python3 transform_pool.py pool-jp-raw.yaml pool-jp.log JP pool-jp.yaml
+
+      - name: Build KR pool (official API, mirror fallback)
+        run: |
+          build() {
+            python3 upstream/scripts/build_clash.py --country "$1" --tcp-only --top-n "$2" \
+              --out "pool-$3-raw.yaml" > "pool-$3-summary.json" 2> "pool-$3.log"
+          }
+          build KR 16 kr || {
+            curl -fsSL "https://cdn.jsdelivr.net/gh/GeorgeXie2333/vpngate-list-mirror@latest/data/vpngate.csv" -o vpngate.csv
+            python3 upstream/scripts/build_clash.py --country KR --tcp-only --top-n 16 \
+              --csv vpngate.csv --out pool-kr-raw.yaml > pool-kr-summary.json 2> pool-kr.log
+          }
+          python3 transform_pool.py pool-kr-raw.yaml pool-kr.log KR pool-kr.yaml
+
+      - name: Commit refreshed pools
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add pool-jp.yaml pool-kr.yaml
+          if git diff --cached --quiet; then
+            echo "pools unchanged"
+          else
+            git commit -m "refresh JP/KR pools $(date -u +%F)"
+            git push
+          fi
