@@ -1,8 +1,8 @@
 proxies:
 - name: JP-干净1
   type: openvpn
-  server: 115.38.19.244
-  port: 1602
+  server: 219.28.138.78
+  port: 1462
   proto: tcp
   udp: false
   username: vpn
@@ -169,8 +169,8 @@ proxies:
   dialer-proxy: 前置-机场
 - name: JP-干净2
   type: openvpn
-  server: 153.176.187.228
-  port: 1623
+  server: 203.76.85.171
+  port: 1475
   proto: tcp
   udp: false
   username: vpn
@@ -337,8 +337,8 @@ proxies:
   dialer-proxy: 前置-机场
 - name: JP-干净3
   type: openvpn
-  server: 113.153.66.199
-  port: 1267
+  server: 112.70.152.39
+  port: 1855
   proto: tcp
   udp: false
   username: vpn
@@ -505,8 +505,8 @@ proxies:
   dialer-proxy: 前置-机场
 - name: JP-干净4
   type: openvpn
-  server: 220.210.140.110
-  port: 1284
+  server: 210.147.155.135
+  port: 1247
   proto: tcp
   udp: false
   username: vpn
@@ -673,8 +673,8 @@ proxies:
   dialer-proxy: 前置-机场
 - name: JP-干净5
   type: openvpn
-  server: 163.215.3.21
-  port: 1898
+  server: 115.179.206.241
+  port: 443
   proto: tcp
   udp: false
   username: vpn
@@ -841,8 +841,8 @@ proxies:
   dialer-proxy: 前置-机场
 - name: JP-干净6
   type: openvpn
-  server: 58.89.7.104
-  port: 1931
+  server: 14.3.232.90
+  port: 1912
   proto: tcp
   udp: false
   username: vpn
@@ -1009,8 +1009,8 @@ proxies:
   dialer-proxy: 前置-机场
 - name: JP-干净7
   type: openvpn
-  server: 58.138.3.1
-  port: 1921
+  server: 220.210.187.80
+  port: 5555
   proto: tcp
   udp: false
   username: vpn
@@ -1177,8 +1177,8 @@ proxies:
   dialer-proxy: 前置-机场
 - name: JP-干净8
   type: openvpn
-  server: 121.107.15.233
-  port: 1646
+  server: 42.124.62.102
+  port: 1857
   proto: tcp
   udp: false
   username: vpn
@@ -1345,8 +1345,8 @@ proxies:
   dialer-proxy: 前置-机场
 - name: JP-备选1
   type: openvpn
-  server: 223.133.135.144
-  port: 1378
+  server: 124.219.214.107
+  port: 1475
   proto: tcp
   udp: false
   username: vpn
@@ -1513,8 +1513,8 @@ proxies:
   dialer-proxy: 前置-机场
 - name: JP-备选2
   type: openvpn
-  server: 125.14.144.70
-  port: 995
+  server: 126.36.211.204
+  port: 1556
   proto: tcp
   udp: false
   username: vpn
@@ -1681,8 +1681,8 @@ proxies:
   dialer-proxy: 前置-机场
 - name: JP-备选3
   type: openvpn
-  server: 59.142.40.235
-  port: 1724
+  server: 60.108.251.162
+  port: 1259
   proto: tcp
   udp: false
   username: vpn
@@ -1849,8 +1849,8 @@ proxies:
   dialer-proxy: 前置-机场
 - name: JP-备选4
   type: openvpn
-  server: 60.126.0.2
-  port: 1730
+  server: 60.71.4.56
+  port: 1393
   proto: tcp
   udp: false
   username: vpn
@@ -2017,8 +2017,8 @@ proxies:
   dialer-proxy: 前置-机场
 - name: JP-备选5
   type: openvpn
-  server: 183.76.9.66
-  port: 1780
+  server: 121.81.4.205
+  port: 1480
   proto: tcp
   udp: false
   username: vpn
@@ -2185,8 +2185,8 @@ proxies:
   dialer-proxy: 前置-机场
 - name: JP-备选6
   type: openvpn
-  server: 220.109.55.183
-  port: 1768
+  server: 125.196.177.249
+  port: 1656
   proto: tcp
   udp: false
   username: vpn
