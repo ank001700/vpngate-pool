@@ -1,8 +1,8 @@
 proxies:
 - name: KR-干净1
   type: openvpn
-  server: 123.143.177.180
-  port: 1660
+  server: 115.91.247.100
+  port: 1332
   proto: tcp
   udp: false
   username: vpn
@@ -169,8 +169,8 @@ proxies:
   dialer-proxy: 前置-机场
 - name: KR-干净2
   type: openvpn
-  server: 118.36.207.30
-  port: 995
+  server: 125.181.35.8
+  port: 1643
   proto: tcp
   udp: false
   username: vpn
@@ -337,7 +337,7 @@ proxies:
   dialer-proxy: 前置-机场
 - name: KR-干净3
   type: openvpn
-  server: 121.159.68.3
+  server: 121.137.15.152
   port: 995
   proto: tcp
   udp: false
@@ -505,8 +505,8 @@ proxies:
   dialer-proxy: 前置-机场
 - name: KR-干净4
   type: openvpn
-  server: 221.150.9.241
-  port: 1217
+  server: 220.88.5.37
+  port: 995
   proto: tcp
   udp: false
   username: vpn
@@ -673,7 +673,7 @@ proxies:
   dialer-proxy: 前置-机场
 - name: KR-干净5
   type: openvpn
-  server: 119.194.239.138
+  server: 121.130.19.59
   port: 995
   proto: tcp
   udp: false
@@ -841,7 +841,7 @@ proxies:
   dialer-proxy: 前置-机场
 - name: KR-干净6
   type: openvpn
-  server: 221.162.197.101
+  server: 211.224.150.63
   port: 995
   proto: tcp
   udp: false
@@ -1009,7 +1009,7 @@ proxies:
   dialer-proxy: 前置-机场
 - name: KR-干净7
   type: openvpn
-  server: 121.185.143.11
+  server: 125.140.129.147
   port: 995
   proto: tcp
   udp: false
@@ -1177,8 +1177,8 @@ proxies:
   dialer-proxy: 前置-机场
 - name: KR-干净8
   type: openvpn
-  server: 175.211.179.57
-  port: 995
+  server: 183.103.15.168
+  port: 1195
   proto: tcp
   udp: false
   username: vpn
@@ -1345,8 +1345,8 @@ proxies:
   dialer-proxy: 前置-机场
 - name: KR-干净9
   type: openvpn
-  server: 14.41.119.142
-  port: 1848
+  server: 183.97.226.15
+  port: 995
   proto: tcp
   udp: false
   username: vpn
@@ -1513,8 +1513,8 @@ proxies:
   dialer-proxy: 前置-机场
 - name: KR-干净10
   type: openvpn
-  server: 211.41.27.114
-  port: 1306
+  server: 218.148.183.177
+  port: 995
   proto: tcp
   udp: false
   username: vpn
@@ -1681,8 +1681,8 @@ proxies:
   dialer-proxy: 前置-机场
 - name: KR-干净11
   type: openvpn
-  server: 124.111.208.232
-  port: 1980
+  server: 58.233.231.56
+  port: 1418
   proto: tcp
   udp: false
   username: vpn
@@ -1849,8 +1849,8 @@ proxies:
   dialer-proxy: 前置-机场
 - name: KR-干净12
   type: openvpn
-  server: 222.103.62.241
-  port: 1375
+  server: 59.11.253.217
+  port: 1382
   proto: tcp
   udp: false
   username: vpn
@@ -2017,7 +2017,7 @@ proxies:
   dialer-proxy: 前置-机场
 - name: KR-干净13
   type: openvpn
-  server: 59.6.63.22
+  server: 218.152.135.86
   port: 995
   proto: tcp
   udp: false
@@ -2185,8 +2185,8 @@ proxies:
   dialer-proxy: 前置-机场
 - name: KR-干净14
   type: openvpn
-  server: 59.19.62.144
-  port: 1230
+  server: 125.132.22.193
+  port: 995
   proto: tcp
   udp: false
   username: vpn
@@ -2351,10 +2351,10 @@ proxies:
 
     '
   dialer-proxy: 前置-机场
-- name: KR-备选1
+- name: KR-干净15
   type: openvpn
-  server: 175.205.4.66
-  port: 1938
+  server: 218.159.1.213
+  port: 1745
   proto: tcp
   udp: false
   username: vpn
@@ -2519,10 +2519,10 @@ proxies:
 
     '
   dialer-proxy: 前置-机场
-- name: KR-备选2
+- name: KR-干净16
   type: openvpn
-  server: 221.159.176.55
-  port: 1266
+  server: 124.5.88.88
+  port: 1762
   proto: tcp
   udp: false
   username: vpn
